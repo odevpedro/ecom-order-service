@@ -1,13 +1,13 @@
 .PHONY: build test run docker-build
 
 build:
-	./mvnw package -DskipTests
+	mvn package -DskipTests
 
 test:
-	./mvnw test
+	mvn test
 
 run:
-	./mvnw spring-boot:run
+	mvn spring-boot:run
 
 docker-build:
 	docker build -t ecom-order-service .
